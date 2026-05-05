@@ -1,0 +1,260 @@
+/*
+Free Basic Html5 Responsive Templates
+Author: Kimmy
+Author URI: http://www.zerotheme.com/
+*/
+/* ---------------------Reset----------------------- */
+a,abbr,acronym,address,applet,article,aside,audio,b,blockquote,big,body,center,canvas,caption,cite,code,command,datalist,dd,del,details,dfn,dl,div,dt,em,embed,fieldset,figcaption,figure,font,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,html,i,iframe,img,ins,kbd,keygen,label,legend,li,meter,nav,object,ol,output,p,pre,progress,q,s,samp,section,small,span,source,strike,strong,sub,sup,table,tbody,tfoot,thead,th,tr,tdvideo,tt,u,ul,var{background:transparent;border:0 none;font-size:100%;margin:0;padding:0;border:0;outline:0;vertical-align:top;}ol, ul {list-style:none;}blockquote, q {quotes:none;}table, table td {padding:0;border:none;border-collapse:collapse;}img {vertical-align:top;}embed {vertical-align:top;}
+article, aside, audio, canvas, command, datalist, details, embed, figcaption, figure, footer, header, hgroup, keygen, meter, nav, output, progress, section, source, video {display:block;}
+mark, rp, rt, ruby, summary, time {display:inline;}
+input, textarea {border:0; padding:0; margin:0; outline: 0;}
+iframe {border:0; margin:0; padding:0;}
+input, textarea, select {margin:0; padding:0px;}
+
+/* -------------------------------------------- */
+/* ------------------Style---------------------- */
+/* -------------------------------------------- */
+
+@font-face {
+	font-family: 'OpenSans';
+	src: url('../fonts/OpenSans.eot?') format('eot'), 
+	     url('../fonts/OpenSans.woff') format('woff'), 
+	     url('../fonts/OpenSans.ttf')  format('truetype'),
+	     url('../fonts/OpenSans.svg#OpenSans') format('svg');
+}
+@font-face {
+	font-family: 'OpenSans-Bold';
+	src: url('../fonts/OpenSans-Bold.eot?') format('eot'), 
+	     url('../fonts/OpenSans-Bold.woff') format('woff'), 
+	     url('../fonts/OpenSans-Bold.ttf')  format('truetype'),
+	     url('../fonts/OpenSans-Bold.svg#OpenSans-Bold') format('svg');
+}
+@font-face {
+	font-family: 'OpenSans-Semibold';
+	src: url('../fonts/OpenSans-Semibold.eot?') format('eot'), 
+	     url('../fonts/OpenSans-Semibold.woff') format('woff'), 
+	     url('../fonts/OpenSans-Semibold.ttf')  format('truetype'),
+	     url('../fonts/OpenSans-Semibold.svg#OpenSans-Semibold') format('svg');
+}
+
+@font-face {
+	font-family: 'AvantGardeITCbyBT-Book';
+	src: url('../fonts/AvantGardeITCbyBT-Book.eot?') format('eot'), 
+	     url('../fonts/AvantGardeITCbyBT-Book.woff') format('woff'), 
+	     url('../fonts/AvantGardeITCbyBT-Book.ttf')  format('truetype'),
+	     url('../fonts/AvantGardeITCbyBT-Book.svg#AvantGardeITCbyBT-Book') format('svg');
+}
+
+html, body {width:100%; padding:0; margin:0;}
+body {background: #42520E url(../images/bg.png) repeat scroll 0 0;color: #292929;font: 14px/25px OpenSans, Helvetica, sans-serif;}
+#top_img {background: #42520E url(../images/top_img.jpg) repeat-x scroll 0 0;height: 480px;}
+/*-------------------------*/
+a{color: #000;text-decoration: none;}
+a:hover {text-decoration: none;}
+
+a.button, input.button {	cursor: pointer;	color: #808080;	line-height: 12px;	font-family: Arial, Helvetica, sans-serif;	font-size: 12px;	font-weight: bold;	background: #E4E4E4;	border:1px solid #DFDFDF;}
+a.button {	display: inline-block;	text-decoration: none;	padding: 6px 12px 6px 12px;}
+input.button {	margin: 0;	border: 0;	height: 24px;	padding: 0px 12px 0px 12px;}
+a.button:hover, input.button:hover {background: #B2B914;color:#ffffff;}
+
+/*-------------Top section */
+#top_sec {width:100%;height: 64px;margin: 0 auto;background:url(../images/top_bg.png) repeat-x;}
+#top_sec_wrapper{ position: relative; width: 1000px; margin: 0 auto; padding: 0;}
+/*------------menu */
+nav {width:590px;height: 43px;margin: 0 auto 15px auto;background:none; float: right;}
+nav ul {list-style: none;margin: 0;padding: 0;}
+nav ul li {position: relative;float: left;padding: 5px;  width: 88px; text-align: center;}
+
+nav ul li.last {border: medium none;}
+
+nav ul li:hover {background: url("../images/menu-bg-act.png") repeat-x scroll 0 10px rgba(0, 0, 0, 0); text-align: center;}
+nav ul li a {font-size: 14px; color: #000;display: block;padding: 6px 0px 6px 0px;margin-bottom: 5px;z-index: 6;position: relative;font-weight:normal; text-transform:uppercase;}
+nav ul li:hover a{color:#fff;}
+
+/*-------------header */
+header {width:1000px;margin:-20px auto 0; height: 130px; background:none;-webkit-border-radius: 20px 20px 0px 0px;-moz-border-radius: 20px 20px 0px 0px;-khtml-border-radius: 20px 20px 0px 0px;border-radius: 20px 20px 0px 0px;}
+
+header #logo {width:260px; height: 84px;  margin: 28px 0 0;}
+header #searchbox{margin-top: 30px;}
+
+
+
+/*-------------content */
+#content {}
+
+.block {padding: 10px 0px;background:#ffffff;-webkit-border-radius: 10px 10px 0px 0px;-moz-border-radius: 10px 10px 0px 0px;-khtml-border-radius: 10px 10px 0px 0px;border-radius: 10px 10px 0px 0px;}
+
+.main-content{}
+.main-content article{margin: 0px 0;overflow:hidden; position:relative}
+.main-content .heading h2{ font-size:15px; line-height:25px; letter-spacing:0; font-weight:normal; font-family: OpenSans-Semibold;}
+.main-content .heading .info{font-size:12px; font-style:italic;}
+.main-content .content{}
+.main-content .content img{float:left; margin:10px 0; }
+
+.price {color: #4e721e;display: inline-block;font-size: 19px; }
+.main-content .footer{}
+.main-content .footer .more{float:right;}
+.main-content .footer .more a{ text-decoration:none;}
+
+.socials {
+    font-size: 0;
+    line-height: 0;
+    padding-top:0px;
+    text-align: center;
+    margin-top: 10px;
+    float: left;
+}
+
+.socials a:hover {
+    opacity: 0.5;
+}
+
+
+.socials a + a {
+    background-position: -27px 0;
+    margin-left: 4px;
+}
+
+.socials a {
+    background: url("../images/socials.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    display: inline-block;
+    font-size: 0;
+    height: 26px;
+    line-height: 0;
+    width: 26px;
+}
+#search {
+    float: right;
+    margin-bottom: 10px;
+}
+
+#search .bg {
+    background: url("../images/search.jpg") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    height: 36px;
+    width: 221px;
+}
+
+#search .submit {
+    background: none repeat scroll 0 0 rgba(0, 0, 0, 0);
+    cursor: pointer;
+    float: right;
+    height: 36px;
+    width: 36px;
+}
+
+#search .input {
+    background: none repeat scroll 0 0 rgba(0, 0, 0, 0);
+    color: #303030;
+    display: inline-block;
+    float: left;
+    font: 13px Arial,Helvetica,sans-serif;
+    height: 26px;
+    padding: 6px 5px;
+    width: 174px;
+}
+
+.sidebar .block1 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #000;
+    margin: 10px 0 10px 0;
+}
+
+.sidebar .heading {
+    background: url("../images/sidebar_head.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    color: #fff;
+    font-size: 18px;
+    font-weight: normal;
+    height: 32px;
+    margin: 1px;
+    padding: 5px;
+    text-shadow: 1px 1px 0px rgba(55, 92, 7, 1);
+}
+.sidebar .content{padding:10px;}
+.sidebar .content img{ background-color: #f4f4f4;
+    border: 1px solid #dbdbdb; padding: 5px; float: left; margin-right: 10px;}
+
+.sidebar .content h4 {
+    line-height: 18px;
+}
+.sidebar .content a {
+    color: #000;
+    font-family: opensans;
+    font-weight: normal;
+}
+
+.sidebar .content section.last {
+    border: medium none;
+    margin-bottom: 0px;
+}
+.sidebar.col05 {
+    margin: 10px 15px 0 0;
+    width: 230px;
+}
+
+.sidebar .content section {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+    padding-bottom: 11px;
+}
+#google_banner {
+    margin: 20px 0;
+}
+
+#google_banner1 {
+    text-align: center;
+}
+header #google_banner {
+    float: right;
+    width: 728px;
+    margin: 10px 0px;
+}
+.featured{background:#000000;-webkit-border-radius: 5px;-moz-border-radius: 5px;-khtml-border-radius: 5px;border-radius: 5px;}
+
+ul {margin:0; padding:0;list-style-image:none;}
+ul.list li {padding-bottom: 5px; line-height:25px; list-style:circle;margin-left:15px;}
+ul.list li a { font-size:14px; color:#292929; line-height:25px;}
+ul.list li a:hover {color:#006699; text-decoration:none;}
+
+/*------------footer */ 
+footer { background: url("../images/bot_bg.png") repeat-x scroll 0 0 rgba(0, 0, 0, 0);
+    height: 50px;
+    margin: 0 auto;
+    width: 100%; position: relative; top: -5px;}
+footer .block2{}
+footer .heading{ color:#ffffff; padding-bottom:5px; padding-left:10px;font-size:20px; font-weight:normal; text-transform:uppercase;}
+footer .content{color:#ffffff; padding-left:10px;}
+footer .content img{float:left; margin:5px; border:#ffffff 5px solid;}
+footer ul {margin:0; padding:0;list-style-image:none;}
+footer ul li { list-style:none;margin-left:20px; border-right: 1px solid #ddd; line-height: 0; padding: 0px; width: 98px;}
+footer ul li a { font-size:14px; color:#ffffff; margin-right: 10px; text-transform: none;}
+footer ul li a:hover {color:#B2B914; text-decoration:none; cursor:pointer;}
+footer .zerogrid .row {
+    margin-bottom: 0;
+}
+
+footer nav ul li:hover {
+    background: none repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+footer nav {
+    float: right;
+    height: 30px;
+    margin-bottom: 0;
+    margin-top: 20px;
+    width: 240px;
+}
+
+/*-------------copyright*/
+
+#copyright {
+    color: #ffffff;
+    display: inline-block;
+    float: left;
+    padding: 15px 0 0 0;
+}
+
+#copyright a {
+    color: #fff;
+    text-decoration: underline;
+}

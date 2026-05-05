@@ -1,0 +1,83 @@
+[2025-03-04 05:51:04] - Starting site function execution...
+[2025-03-04 05:51:04] - Processing site ID: 1
+[2025-03-04 05:51:04] - Site ID 1 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 2
+[2025-03-04 05:51:04] - Site ID 2 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 8
+[2025-03-04 05:51:04] - Site ID 8 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 10
+[2025-03-04 05:51:04] - Site ID 10 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 12
+[2025-03-04 05:51:04] - Site ID 12 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 13
+[2025-03-04 05:51:04] - Site ID 13 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 14
+[2025-03-04 05:51:04] - Site ID 14 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 15
+[2025-03-04 05:51:04] - Site ID 15 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 16
+[2025-03-04 05:51:04] - Site ID 16 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 17
+[2025-03-04 05:51:04] - Site ID 17 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 18
+[2025-03-04 05:51:04] - Site ID 18 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 19
+[2025-03-04 05:51:04] - Site ID 19 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 20
+[2025-03-04 05:51:04] - Site ID 20 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 21
+[2025-03-04 05:51:04] - Site ID 21 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 22
+[2025-03-04 05:51:04] - Site ID 22 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 23
+[2025-03-04 05:51:04] - Site ID 23 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 24
+[2025-03-04 05:51:04] - Site ID 24 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 25
+[2025-03-04 05:51:04] - Site ID 25 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 27
+[2025-03-04 05:51:04] - Site ID 27 processed successfully.
+[2025-03-04 05:51:04] - Processing site ID: 28
+[2025-03-04 05:51:04] - Site ID 28 processed successfully.
+[2025-03-04 05:52:54] - Starting site function execution...
+[2025-03-04 05:52:54] - Processing site ID: 1
+[2025-03-04 05:52:54] - Site ID 1 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 2
+[2025-03-04 05:52:54] - Site ID 2 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 8
+[2025-03-04 05:52:54] - Site ID 8 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 10
+[2025-03-04 05:52:54] - Site ID 10 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 12
+[2025-03-04 05:52:54] - Site ID 12 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 13
+[2025-03-04 05:52:54] - Site ID 13 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 14
+[2025-03-04 05:52:54] - Site ID 14 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 15
+[2025-03-04 05:52:54] - Site ID 15 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 16
+[2025-03-04 05:52:54] - Site ID 16 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 17
+[2025-03-04 05:52:54] - Site ID 17 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 18
+[2025-03-04 05:52:54] - Site ID 18 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 19
+[2025-03-04 05:52:54] - Site ID 19 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 20
+[2025-03-04 05:52:54] - Site ID 20 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 21
+[2025-03-04 05:52:54] - Site ID 21 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 22
+[2025-03-04 05:52:54] - Site ID 22 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 23
+[2025-03-04 05:52:54] - Site ID 23 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 24
+[2025-03-04 05:52:54] - Site ID 24 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 25
+[2025-03-04 05:52:54] - Site ID 25 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 27
+[2025-03-04 05:52:54] - Site ID 27 processed successfully.
+[2025-03-04 05:52:54] - Processing site ID: 28
+[2025-03-04 05:52:54] - Site ID 28 processed successfully.
+[2025-03-04 05:52:54] - Site function execution completed.
